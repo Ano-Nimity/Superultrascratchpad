@@ -639,3 +639,171 @@ AssertionError: '/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp9j15bniz/re
 Ran 191 tests in 17.868s
 
 FAILED (failures=2, errors=1)
+
+Doctor: checking NAS, Ollama, and AnythingLLM runtime...
+{
+  "checks": {
+    "bounded_fts_smoke": {
+      "count": 0,
+      "detail": "query completed",
+      "ok": true
+    },
+    "database_locks": {
+      "count": 0,
+      "detail": {
+        "feedback": {
+          "database": "/Users/player_one/Projects/library-ai/index/search-feedback.db",
+          "exists": true,
+          "holders": [],
+          "impacts": [],
+          "locked": false,
+          "stale_metadata": []
+        },
+        "library": {
+          "database": "/Users/player_one/Projects/library-ai/index/library.db",
+          "exists": true,
+          "holders": [],
+          "impacts": [],
+          "locked": false,
+          "stale_metadata": [
+            {
+              "command": null,
+              "metadata": "pid=14982 command=/Users/player_one/Projects/library-ai/src/index_cli.py scan /Volumes/ai-index/shared --source shared --mode filename",
+              "path": "/Users/player_one/Projects/library-ai/index/library.db.write.lock",
+              "pid": 14982,
+              "reason": "lock is free but owner metadata remains",
+              "role": "application_writer",
+              "running": false
+            }
+          ]
+        }
+      },
+      "ok": true
+    },
+    "embedding_identity": {
+      "count": 0,
+      "detail": {
+        "identity": "nomic-embed-text:0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "metadata_rows": 1,
+        "stale_documents": 0,
+        "stale_scan": "skipped"
+      },
+      "ok": true
+    },
+    "expected_mcp_servers": {
+      "count": 0,
+      "detail": {
+        "config": "/Users/player_one/Library/Application Support/anythingllm-desktop/storage/plugins/anythingllm_mcp_servers.json",
+        "missing": []
+      },
+      "ok": true
+    },
+    "indexed_documents": {
+      "count": 0,
+      "detail": {
+        "count": 60025,
+        "minimum": 1
+      },
+      "ok": true
+    },
+    "indexed_source_counts": {
+      "count": 0,
+      "detail": {
+        "counts": {
+          "backups": 36834,
+          "calibre": 912,
+          "library": 4309,
+          "music": 2436,
+          "photos": 13884,
+          "shared": 40,
+          "videos": 1610
+        },
+        "expected": [],
+        "missing": []
+      },
+      "ok": true
+    },
+    "mount_state": {
+      "count": 0,
+      "detail": "mounted",
+      "ok": true
+    },
+    "ollama_embedding_model": {
+      "count": 0,
+      "detail": {
+        "indexed": "nomic-embed-text:0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "running": "nomic-embed-text:0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+      },
+      "ok": true
+    },
+    "quick_check": {
+      "count": 0,
+      "detail": "skipped in quick mode; run without --quick for a full scan",
+      "ok": true
+    },
+    "required_document_columns": {
+      "count": 0,
+      "detail": "present",
+      "ok": true
+    },
+    "required_schema": {
+      "count": 0,
+      "detail": "present",
+      "ok": true
+    },
+    "required_vector_columns": {
+      "count": 0,
+      "detail": "present",
+      "ok": true
+    },
+    "scan_freshness": {
+      "count": 1,
+      "detail": {
+        "age_hours": null,
+        "latest_success_utc": null,
+        "maximum_age_hours": 192.0,
+        "missing_full_scan_sources": [
+          "music"
+        ],
+        "per_source_full_scan_utc": {
+          "backups": "2026-11-22T07:15:27.937453+00:00",
+          "library": "2026-11-22T07:02:03.683431+00:00",
+          "photos": "2026-11-22T07:07:38.665462+00:00",
+          "shared": "2026-11-22T07:15:28.171705+00:00",
+          "videos": "2026-11-22T07:02:12.885372+00:00"
+        }
+      },
+      "ok": false
+    },
+    "schema_version": {
+      "count": 1,
+      "detail": {
+        "expected": 2,
+        "installed": 1
+      },
+      "ok": false
+    },
+    "unfinished_scan_runs": {
+      "count": 0,
+      "detail": {
+        "count": 0
+      },
+      "ok": true
+    },
+    "unresolved_scan_failures": {
+      "count": 148,
+      "detail": {
+        "count": 148
+      },
+      "ok": false
+    }
+  },
+  "database": "/Users/player_one/Projects/library-ai/index/library.db",
+  "issues": [
+    "schema_version: {'installed': 1, 'expected': 2}",
+    "unresolved_scan_failures: {'count': 148}",
+    "scan_freshness: {'latest_success_utc': None, 'age_hours': None, 'maximum_age_hours': 192.0, 'per_source_full_scan_utc': {'backups': '2026-11-22T07:15:27.937453+00:00', 'library': '2026-11-22T07:02:03.683431+00:00', 'photos': '2026-11-22T07:07:38.665462+00:00', 'shared': '2026-11-22T07:15:28.171705+00:00', 'videos': '2026-11-22T07:02:12.885372+00:00'}, 'missing_full_scan_sources': ['music']}"
+  ],
+  "mode": "quick",
+  "ok": false
+}
