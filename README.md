@@ -1,47 +1,573 @@
-Run these on the Mac from the project directory.
+m0000gp/T/tmp0ynxsjz1/files. Likely causes:
+ 1. share not mounted (check the configured NAS root: /Volumes/ai-index)
+ 2. --ext filter or exclusion list excluded everything
+ 3. directory is genuinely empty
+Scanning 0 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp0ynxsjz1/files (source=library, mode=filename)
+Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Removing 1 stale document(s) and 0 stale failure record(s):
+  document: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp0ynxsjz1/files/gone.txt
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
+  FAILED /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub: broken
+Scan progress: item 1/1; hashed 6 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 1 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 1 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
+Retrying changed failed file: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
+Scan progress: item 1/1; hashed 20 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmppwbrnvnm/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmppwbrnvnm/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmppwbrnvnm/files/large.txt
+Scan progress: item 1/1; hashed 2.0 MiB; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmppwbrnvnm/files/large.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files/note.txt
+Scan progress: item 1/1; hashed 15 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files/note.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Embedding identity changed; building shadow generation 0/1.
+Re-embedded 1/1 vector(s)...
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files/note.txt
+Scan progress: item 1/1; hashed 15 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files/note.txt
+Done: 0 added, 0 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Excluded exact path and all descendants: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp8nhz7kf_/files/book
+Purged 0 indexed document(s) and 0 failure record(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp8nhz7kf_/files (source=library, mode=filename)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp8nhz7kf_/files (source=library, mode=filename)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp8nhz7kf_/files/book-old/visible.txt
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp8nhz7kf_/files/book-old/visible.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 1 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsoxzcx8l/files (source=library, mode=filename)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsoxzcx8l/files (source=library, mode=filename)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsoxzcx8l/files/private/secret.txt
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsoxzcx8l/files/private/secret.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Excluded exact path and all descendants: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsoxzcx8l/files/private
+Purged 1 indexed document(s) and 1 failure record(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp04xmtxy4/files (source=photos, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp04xmtxy4/files (source=photos, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp04xmtxy4/files/sign.jpg
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp04xmtxy4/files/sign.jpg
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpq4_e8zvt/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpq4_e8zvt/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpq4_e8zvt/files/Author/Book/Book.epub
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpq4_e8zvt/files/Author/Book/Book.epub
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpq4_e8zvt/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpq4_e8zvt/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpq4_e8zvt/files/Author/Book/Book.pdf
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpq4_e8zvt/files/Author/Book/Book.pdf
+Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 1 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphg5tngt6/files (source=library, mode=filename)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphg5tngt6/files (source=library, mode=filename)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphg5tngt6/files/tax-2024.txt
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphg5tngt6/files/tax-2024.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphg5tngt6/files (source=library, mode=filename)
+Scanning 2 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphg5tngt6/files (source=library, mode=filename)
+Scan progress: item 1/2; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphg5tngt6/files/tax-2024.txt
+Scan progress: item 2/2; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphg5tngt6/files/tax-2025.txt
+Done: 1 added, 0 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpjouvtycr/files/calibrelibrary1 (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpjouvtycr/files/calibrelibrary1 (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpjouvtycr/files/calibrelibrary1/Author/Book/Book.epub
+  FAILED /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpjouvtycr/files/calibrelibrary1/Author/Book/Book.epub: broken epub
+Scan progress: item 1/1; hashed 13 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpjouvtycr/files/calibrelibrary1/Author/Book/Book.epub
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 1 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpjouvtycr/files (source=library, mode=filename)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpjouvtycr/files (source=library, mode=filename)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpjouvtycr/files/calibrelibrary1/Author/Book/Book.epub
+Done: 0 added, 0 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files/Author/Book/Book.epub
+  FAILED /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files/Author/Book/Book.epub: broken epub
+Scan progress: item 1/1; hashed 13 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files/Author/Book/Book.epub
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 1 new failure(s).
+Retrying /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files/Author/Book/Book.epub (source=calibre, mode=content)
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files/Author/Book (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files/Author/Book (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files/Author/Book/Book.epub
+Scan progress: item 1/1; hashed 6 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files/Author/Book/Book.epub
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Retry succeeded; persistent record cleared for /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpxz23on4x/files/Author/Book/Book.epub.
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmprz9cj3ia/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmprz9cj3ia/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmprz9cj3ia/files/Author/Book/Book.epub
+  FAILED /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmprz9cj3ia/files/Author/Book/Book.epub: broken
+Scan progress: item 1/1; hashed 6 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmprz9cj3ia/files/Author/Book/Book.epub
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 1 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmprz9cj3ia/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmprz9cj3ia/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmprz9cj3ia/files/Author/Book/Book.epub
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmprz9cj3ia/files/Author/Book/Book.epub
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 1 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp85oc6wrb/files (source=backups, mode=filename)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp85oc6wrb/files (source=backups, mode=filename)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp85oc6wrb/files/backups/library-ai/README.md
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp85oc6wrb/files/backups/library-ai/README.md
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpk_sk7wwz/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpk_sk7wwz/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpk_sk7wwz/files/scan.pdf
+Scan progress: item 1/1; hashed 3 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpk_sk7wwz/files/scan.pdf
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpk_sk7wwz/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpk_sk7wwz/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpk_sk7wwz/files/scan.pdf
+Scan progress: item 1/1; hashed 3 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpk_sk7wwz/files/scan.pdf
+Done: 0 added, 0 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpyiaic25u/files (source=photos, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpyiaic25u/files (source=photos, mode=content)
+OCR-capable files found, but this is a non-interactive scan; OCR is skipped unless --ocr is supplied.
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpyiaic25u/files/sign.jpg
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpyiaic25u/files/sign.jpg
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 1 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpmwnrpe1a/files (source=photos, mode=content)
+Scanning 2 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpmwnrpe1a/files (source=photos, mode=content)
+This scan contains OCR-capable PDFs or images. Enable local OCR for this scan? [y/N] OCR enabled for this scan.
+Scan progress: item 1/2; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpmwnrpe1a/files/second.png
+Scan progress: item 2/2; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpmwnrpe1a/files/first.jpg
+Done: 2 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files/scan.pdf
+Scan progress: item 1/1; hashed 3 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files/scan.pdf
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files/scan.pdf
+Scan progress: item 1/1; hashed 3 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files/scan.pdf
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files/scan.pdf
+Scan progress: item 1/1; hashed 3 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files/scan.pdf
+Done: 0 added, 0 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files/scan.pdf
+Scan progress: item 1/1; hashed 3 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsu4x46ad/files/scan.pdf
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpw8xnlfh0/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpw8xnlfh0/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpw8xnlfh0/files/large.txt
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpw8xnlfh0/files/large.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 1 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd41fmwup/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd41fmwup/files (source=calibre, mode=content)
+This scan contains OCR-capable PDFs or images. Enable local OCR for this scan? [y/N] y
+OCR enabled for this scan.
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd41fmwup/files/Author/Book/Book.epub
+Scan progress: item 1/1; hashed 3 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd41fmwup/files/Author/Book/Book.epub
+Done: 1 added, 0 updated, 0 skipped/unchanged, 1 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpfnv5rsp6/files (source=photos, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpfnv5rsp6/files (source=photos, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpfnv5rsp6/files/large.jpg
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpfnv5rsp6/files/large.jpg
+Done: 1 added, 0 updated, 0 skipped/unchanged, 1 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpcfmsrfd8/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpcfmsrfd8/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpcfmsrfd8/files/Author/Book/Book.epub
+  FAILED /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpcfmsrfd8/files/Author/Book/Book.epub: broken epub
+Scan progress: item 1/1; hashed 11 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpcfmsrfd8/files/Author/Book/Book.epub
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 1 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpcfmsrfd8/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpcfmsrfd8/files (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpcfmsrfd8/files/Author/Book/Book.epub
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpcfmsrfd8/files/Author/Book/Book.epub
+Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 1 persistent failure(s) skipped, 1 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files (source=library, mode=filename)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files (source=library, mode=filename)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files/gone.txt
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files/gone.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files (source=library, mode=filename)
+WARNING: 0 candidate files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files. Likely causes:
+ 1. share not mounted (check the configured NAS root: /Volumes/ai-index)
+ 2. --ext filter or exclusion list excluded everything
+ 3. directory is genuinely empty
+Scanning 0 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files (source=library, mode=filename)
+Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files (source=library, mode=filename)
+WARNING: 0 candidate files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files. Likely causes:
+ 1. share not mounted (check the configured NAS root: /Volumes/ai-index)
+ 2. --ext filter or exclusion list excluded everything
+ 3. directory is genuinely empty
+Scanning 0 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files (source=library, mode=filename)
+Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Would remove 1 stale document(s) and 0 stale failure record(s):
+  document: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files/gone.txt
+Dry run only. Re-run with --apply after reviewing these paths.
+Removing 1 stale document(s) and 0 stale failure record(s):
+  document: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/files/gone.txt
+Prune applied. Rollback database: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphwjs6yih/prune-rollbacks/library-20261123-101913-3803.db
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo66v5rf5/files (source=library, mode=filename)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo66v5rf5/files (source=library, mode=filename)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo66v5rf5/files/unreadable.txt
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo66v5rf5/files/unreadable.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvushs461/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvushs461/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvushs461/files/scan.pdf
+Scan progress: item 1/1; hashed 3 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvushs461/files/scan.pdf
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvushs461/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvushs461/files (source=library, mode=content)
+This scan contains OCR-capable PDFs or images. Enable local OCR for this scan? [y/N] OCR enabled for this scan.
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvushs461/files/scan.pdf
+Scan progress: item 1/1; hashed 3 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvushs461/files/scan.pdf
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files (source=calibre, mode=content)
+This scan contains OCR-capable PDFs or images. Enable local OCR for this scan? [y/N] y
+OCR enabled for this scan.
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files/Author/Book/Book.epub
+Scan progress: item 1/1; hashed 7 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files/Author/Book/Book.epub
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Retrying /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files/Author/Book/Book.pdf (source=calibre, mode=content)
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files/Author/Book (source=calibre, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files/Author/Book (source=calibre, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files/Author/Book/Book.pdf
+Scan progress: item 1/1; hashed 8 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files/Author/Book/Book.epub
+Done: 0 added, 0 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Retry succeeded; persistent record cleared for /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpbjh8rh_r/files/Author/Book/Book.pdf.
+Search: finding full-text matches...
+Search: embedding query...
+Search: scoring 1 semantic vector(s)...
+Search: scored 1/1 semantic vectors.
+Search: done in 0.0s.
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp57dua6tv/files (source=library, mode=filename)
+WARNING: 0 candidate files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp57dua6tv/files. Likely causes:
+ 1. share not mounted (check the configured NAS root: /Volumes/ai-index)
+ 2. --ext filter or exclusion list excluded everything
+ 3. directory is genuinely empty
+Scanning 0 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp57dua6tv/files (source=library, mode=filename)
+Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 2 excluded, 0 new failure(s).
+Embedding identity changed; building shadow generation 0/257.
+Re-embedded 256/257 vector(s)...Embedding identity changed; building shadow generation 256/257.
+Re-embedded 257/257 vector(s)...
+Embedding identity changed; building shadow generation 0/257.
+Re-embedded 257/257 vector(s)...
+Active generation 1: missing=0, orphan=0, malformed=0, mixed_dimensions=1, stale_hashes=1
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo3ok8lke/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo3ok8lke/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo3ok8lke/files/scan.pdf
+Scan progress: item 1/1; hashed 9 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo3ok8lke/files/scan.pdf
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo3ok8lke/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo3ok8lke/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo3ok8lke/files/scan.pdf
+Scan progress: item 1/1; hashed 9 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpo3ok8lke/files/scan.pdf
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphfvzcfe8/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphfvzcfe8/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphfvzcfe8/files/note.txt
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphfvzcfe8/files/note.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphfvzcfe8/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphfvzcfe8/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphfvzcfe8/files/note.txt
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmphfvzcfe8/files/note.txt
+Done: 0 added, 0 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp6mi4bxu5/files (source=library, mode=content)
+Scanning 2 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp6mi4bxu5/files (source=library, mode=content)
+Scan progress: item 1/2; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp6mi4bxu5/files/unreadable.txt
+Scan progress: item 2/2; hashed 17 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp6mi4bxu5/files/missing.txt
+Done: 2 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp6mi4bxu5/files (source=library, mode=content)
+NOTE: 1 unreadable directories skipped (e.g. /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp6mi4bxu5/files/unreadable.txt: denied) — normal for #recycle or admin-only folders
+WARNING: 0 candidate files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp6mi4bxu5/files. Likely causes:
+ 1. share not mounted (check the configured NAS root: /Volumes/ai-index)
+ 2. --ext filter or exclusion list excluded everything
+ 3. directory is genuinely empty
+Scanning 0 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp6mi4bxu5/files (source=library, mode=content)
+Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files (source=library, mode=content)
+Scanning 2 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files (source=library, mode=content)
+Scan progress: item 1/2; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files/first.txt
+Scan progress: item 2/2; hashed 11 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files/second.txt
+Done: 2 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Embedding identity changed; building shadow generation 0/2.
+Re-embedded 2/2 vector(s)...
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files (source=library, mode=content)
+Scanning 2 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files (source=library, mode=content)
+Scan progress: item 1/2; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files/first.txt
+Scan progress: item 2/2; hashed 11 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files/second.txt
+Done: 0 added, 0 updated, 2 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files (source=library, mode=content)
+Scanning 2 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files (source=library, mode=content)
+Scan progress: item 1/2; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files/first.txt
+Scan progress: item 2/2; hashed 13 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files/second.txt
+Done: 0 added, 1 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Embedding identity changed; building shadow generation 1/2.
+Re-embedded 2/2 vector(s)...
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files (source=library, mode=content)
+Scanning 2 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files (source=library, mode=content)
+Scan progress: item 1/2; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files/first.txt
+Scan progress: item 2/2; hashed 13 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_roi1oj/files/second.txt
+Done: 0 added, 0 updated, 2 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp1yqkhsgh/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp1yqkhsgh/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp1yqkhsgh/files/note.txt
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp1yqkhsgh/files/note.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp1yqkhsgh/files (source=library, mode=filename)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp1yqkhsgh/files (source=library, mode=filename)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp1yqkhsgh/files/note.txt
+Done: 0 added, 0 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_ah_31j/files (source=videos, mode=metadata)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_ah_31j/files (source=videos, mode=metadata)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_ah_31j/files/movie.mp4
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_ah_31j/files/movie.mp4
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_ah_31j/files (source=videos, mode=metadata)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_ah_31j/files (source=videos, mode=metadata)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_ah_31j/files/movie.mp4
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpc_ah_31j/files/movie.mp4
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files/note.txt
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files/note.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files/note.txt
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files/note.txt
+Done: 0 added, 0 updated, 1 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files/note.txt
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpwclwdwiq/files/note.txt
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsm5dwmpr/files (source=library, mode=filename)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsm5dwmpr/files (source=library, mode=filename)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsm5dwmpr/files/visible.txt
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpsm5dwmpr/files/visible.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 2 excluded, 0 new failure(s).
+Would remove 0 stale document(s) and 0 stale failure record(s):
+Dry run only. Re-run with --apply after reviewing these paths.
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpecgeabqm/files (source=library, mode=filename)
+Scanning 3 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpecgeabqm/files (source=library, mode=filename)
+Scan progress: item 1/3; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpecgeabqm/files/visible.txt
+Scan progress: item 3/3; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpecgeabqm/files/.visible-hidden-name.txt
+Done: 3 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 3 excluded, 0 new failure(s).
+Would remove 0 stale document(s) and 0 stale failure record(s):
+Dry run only. Re-run with --apply after reviewing these paths.
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmptg9x00w3/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmptg9x00w3/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmptg9x00w3/files/note.txt
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmptg9x00w3/files/note.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files/note.txt
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files/note.txt
+Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files (source=library, mode=content)
+Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files (source=library, mode=content)
+Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files/note.txt
+Scan progress: item 1/1; hashed 4 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files/note.txt
+Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files (source=library, mode=content)
+WARNING: 0 candidate files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files. Likely causes:
+ 1. share not mounted (check the configured NAS root: /Volumes/ai-index)
+ 2. --ext filter or exclusion list excluded everything
+ 3. directory is genuinely empty
+Scanning 0 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files (source=library, mode=content)
+Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files (source=library, mode=content)
+WARNING: 0 candidate files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files. Likely causes:
+ 1. share not mounted (check the configured NAS root: /Volumes/ai-index)
+ 2. --ext filter or exclusion list excluded everything
+ 3. directory is genuinely empty
+Scanning 0 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files (source=library, mode=content)
+Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
+Removing 1 stale document(s) and 0 stale failure record(s):
+  document: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/files/note.txt
+Prune applied. Rollback database: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpd_ycruex/prune-rollbacks/library-20261123-101915-3803.db
+SKIPPED: another ingestion run holds /var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpkgpfrq_1/scheduled.lock
 
-Required update/install:
+[1/2] one
 
-```sh
-cd ~/Projects/library-ai
-git pull --rebase
-uv sync --locked
+[2/2] two
+COMMAND FAILED (1): two
 
-./src/install-shell-commands.sh install
-source ~/.zshrc
-./src/install-shell-commands.sh check
-```
+Ingestion profile 'test' finished: 1 succeeded, 1 failed.
 
-Quit AnythingLLM, then refresh its MCP configuration:
+[1/2] cancelled
+COMMAND CANCELLED: cancelled
 
-```sh
-.venv/bin/python src/install_anythingllm_mcp.py
-.venv/bin/python src/install_anythingllm_mcp.py --check
-```
+nightly: test
+Ingestion log: /var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpfc07q0r8/logs/ingest-nightly-20261123-101915-860937-3803.log
 
-Copy the fenced body from `anythingllm-system-prompt.md` into AnythingLLM again. It should contain:
+nightly: test
+  1. child
+     /Users/player_one/Projects/library-ai/.venv/bin/python -c 'import sys; print('"'"'child out'"'"'); print('"'"'child err'"'"', file=sys.stderr)'
+Ingestion log: /var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpasst0cwm/logs/ingest-nightly-20261123-101915-863193-3803.log
 
-```text
-LIBRARY_AI_PROMPT_VERSION=2026-11-22.4
-```
+nightly: test
+Ingestion log: /var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpoy3e6br6/logs/ingest-nightly-20261123-101915-876829-3803.log
+Search: finding full-text matches...
+Search: embedding query...
+Search: done in 0.0s.
+Search: finding full-text matches...
+Search: embedding query...
+Search: done in 0.0s.
+Search: finding full-text matches...
+Search: embedding query...
+Search: done in 0.0s.
+Search: finding full-text matches...
+Search: embedding query...
+Search: done in 0.0s.
+Ignoring stale resume state partial.json: unusable resume state: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Ignoring stale resume state partial.json: invalid resume object
+Book: Bad Citations — unknown author
+1 chunks to map...
+[1/1] 0.0 min elapsed
+Reducing...
+Book: Retry Book — unknown author
+4-retry.digest.md already exists and is current; retrying indexing.
+Indexed existing digest /var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp54zq5mcn/digests/4-retry.digest.md
+Book: Example Book — A. Writer
+2 chunks to map...
+[2/2] 0.0 min elapsed
+Reducing...
+Wrote and indexed /var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf5b0n7o8/digests/7-example.digest.md
+Ignoring stale resume state partial.json: mismatched document_hash
+Ignoring stale resume state partial.json: mismatched chunks_digest
+======================================================================
+ERROR: test_read_db_reports_legacy_schema_migration (test_index_cli.IndexBehaviorTests.test_read_db_reports_legacy_schema_migration)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/player_one/Projects/library-ai/tests/test_index_cli.py", line 1054, in test_read_db_reports_legacy_schema_migration
+    index_cli.read_db()
+  File "/Users/player_one/Projects/library-ai/src/index_cli.py", line 527, in read_db
+    validate_read_schema(con)
+  File "/Users/player_one/Projects/library-ai/src/index_cli.py", line 487, in validate_read_schema
+    generation_row = con.execute(
+                     ^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: index_metadata
 
-If scheduled ingestion is enabled:
+======================================================================
+FAIL: test_install_merges_managed_entries_and_backs_up_existing_config (test_install_anythingllm_mcp.AnythingLlmMcpInstallerTests.test_install_merges_managed_entries_and_backs_up_existing_config)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/player_one/Projects/library-ai/tests/test_install_anythingllm_mcp.py", line 83, in test_install_merges_managed_entries_and_backs_up_existing_config
+    self.assertEqual(
+AssertionError: '/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm00[42 chars]thon' != '/private/var/folders/k9/6chb_l7j461_ff6r2w[50 chars]thon'
+- /var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp3pckgknj/library-ai/.venv/bin/python
++ /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp3pckgknj/library-ai/.venv/bin/python
+? ++++++++
 
-```sh
-./src/install-ingest-schedules.sh install
-```
 
-Focused automated tests for changed code:
+======================================================================
+FAIL: test_version_one_additions_bundle_remains_verifiable_and_restorable (test_maintenance.MaintenanceTests.test_version_one_additions_bundle_remains_verifiable_and_restorable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/player_one/Projects/library-ai/tests/test_maintenance.py", line 351, in test_version_one_additions_bundle_remains_verifiable_and_restorable
+    self.assertIn(str(restored), preview["targets"])
+AssertionError: '/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp_48xypw8/restored-system-prompt.md' not found in ['/private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp_48xypw8/legacy-restored.db', '/private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp_48xypw8/restored-system-prompt.md', '/private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp_48xypw8/legacy-digests']
 
-```sh
-.venv/bin/python -m unittest -q \
-  tests.test_project_paths \
-  tests.test_install_anythingllm_mcp \
-  tests.test_shell_commands \
-  tests.test_ingest \
-  tests.test_index_cli \
-  tests.test_index_lifecycle \
-  tests.test_library_search \
+----------------------------------------------------------------------
+Ran 277 tests in 12.374s
+
+FAILED (failures=2, errors=1)
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2 took 12s
+❯ echo "unittest exit: $?"
+unittest exit: 1
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2
+❯ libstats
+Statistics: counting documents and index chunks...
+echo "lStatistics: summarizing failures and media metadata...
+Library index statistics
+
+Overview
+- Documents: 60,026
+- Search chunks: 188,179 full-text; 188,179 vectors
+- Latest indexed record: 2026-11-22 13:02:08
+- Database size: 1.9 GiB
+- Embedding identity: nomic-embed-text:0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f
+- Documents with stale/missing embedding identity: 0
+
+Documents by source and achieved mode
+- backups / content: 6,892
+- backups / filename: 29,942
+- calibre / content: 904
+- calibre / metadata: 8
+- library / content: 71
+- library / filename: 4,238
+- music / content: 341
+- music / metadata: 2,095
+- photos / content: 9,802
+- photos / filename: 60
+- photos / metadata: 4,022
+- shared / filename: 41
+- videos / content: 404
+- videos / filename: 868
+- videos / metadata: 338
+
+Index quality
+- Requested content, achieved metadata: 8
+- Fallback reasons: extraction error (8)
+- Excluded paths: 0
+- Persistent failures: 148
+  - backups / extraction: 68
+  - calibre / extraction: 62
+  - library / extraction: 3
+  - photos / extraction: 6
+  - videos / extraction: 9
+
+Formats
+- jpg (12,364), png (5,950), zip (3,568), [unknown] (2,977), heic (2,841), mov (2,647), svg (2,581), eps (2,456), dxf (2,441), bin (2,014), ini (1,880), txt (1,364), other (16,943)
+
+Video technical metadata
+- Metadata records: 3,741
+- By source: photos (2,131), videos (1,610)
+- Total duration represented: 24d 10h 45m 36s
+- Total file size represented: 1.4 TiB
+- Video codecs: h264 (1,389), hevc (1,032), png (43), mjpeg (32), mpeg4 (22), msmpeg4v3 (2), other (3)
+- Audio codecs: pcm_s16le (1,234), aac (1,004), ac3 (121), eac3 (93), dts (36), mp3 (15), other (24)
+- Resolutions: 1920x1080 (747), 1920x1440 (663), 1440x1080 (521), 720x1280 (59), 3840x2160 (55), 1280x960 (42), other (436)
+
+Music metadata
+- Metadata records: 2,436
+- Total duration represented: 7d 4h 50m
+- With artist: 1,128/2,436
+- With album: 630/2,436
+- With title: 1,170/2,436
+- With date: 568/2,436
+- With genre: 683/2,436
+
+Photo metadata
+- Image metadata records: 11,753
+- With camera make/model: 8,614/11,753
+- With capture date: 9,456/11,753
+- With GPS coordinates: 4,022/11,753
+- With image dimensions: 11,693/11,753
+- With keywords/description: 2,064/11,753
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2 took 5s
+❯ echo "libstats exit: $?"
+libstats exit: 0
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2
+❯  tests.test_library_search \
   tests.test_libsearch_mcp \
   tests.test_maintenance \
   tests.test_grounding_contract \
