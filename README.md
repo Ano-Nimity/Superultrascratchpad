@@ -1,34 +1,308 @@
-m0000gp/T/tmp0ynxsjz1/files. Likely causes:
- 1. share not mounted (check the configured NAS root: /Volumes/ai-index)
- 2. --ext filter or exclusion list excluded everything
- 3. directory is genuinely empty
-Scanning 0 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp0ynxsjz1/files (source=library, mode=filename)
-Done: 0 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
-Removing 1 stale document(s) and 0 stale failure record(s):
-  document: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmp0ynxsjz1/files/gone.txt
-Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
-Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
-Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
-  FAILED /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub: broken
-Scan progress: item 1/1; hashed 6 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
-Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 1 new failure(s).
-Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
-Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
-Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
-Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
-Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 1 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
-Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
-Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files (source=calibre, mode=content)
-Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
-Retrying changed failed file: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
-Scan progress: item 1/1; hashed 20 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpf8n3_gez/files/Author/Book/Book.epub
-Done: 0 added, 1 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
-Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmppwbrnvnm/files (source=library, mode=content)
-Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmppwbrnvnm/files (source=library, mode=content)
-Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmppwbrnvnm/files/large.txt
-Scan progress: item 1/1; hashed 2.0 MiB; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmppwbrnvnm/files/large.txt
-Done: 1 added, 0 updated, 0 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 0 excluded, 0 new failure(s).
-Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files (source=library, mode=content)
+❯ echo "unittest exit: $?"
+unittest exit: 1
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2
+❯ libstats
+Statistics: counting documents and index chunks...
+echo "lStatistics: summarizing failures and media metadata...
+Library index statistics
+
+Overview
+- Documents: 60,026
+- Search chunks: 188,179 full-text; 188,179 vectors
+- Latest indexed record: 2026-11-22 13:02:08
+- Database size: 1.9 GiB
+- Embedding identity: nomic-embed-text:0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f
+- Documents with stale/missing embedding identity: 0
+
+Documents by source and achieved mode
+- backups / content: 6,892
+- backups / filename: 29,942
+- calibre / content: 904
+- calibre / metadata: 8
+- library / content: 71
+- library / filename: 4,238
+- music / content: 341
+- music / metadata: 2,095
+- photos / content: 9,802
+- photos / filename: 60
+- photos / metadata: 4,022
+- shared / filename: 41
+- videos / content: 404
+- videos / filename: 868
+- videos / metadata: 338
+
+Index quality
+- Requested content, achieved metadata: 8
+- Fallback reasons: extraction error (8)
+- Excluded paths: 0
+- Persistent failures: 148
+  - backups / extraction: 68
+  - calibre / extraction: 62
+  - library / extraction: 3
+  - photos / extraction: 6
+  - videos / extraction: 9
+
+Formats
+- jpg (12,364), png (5,950), zip (3,568), [unknown] (2,977), heic (2,841), mov (2,647), svg (2,581), eps (2,456), dxf (2,441), bin (2,014), ini (1,880), txt (1,364), other (16,943)
+
+Video technical metadata
+- Metadata records: 3,741
+- By source: photos (2,131), videos (1,610)
+- Total duration represented: 24d 10h 45m 36s
+- Total file size represented: 1.4 TiB
+- Video codecs: h264 (1,389), hevc (1,032), png (43), mjpeg (32), mpeg4 (22), msmpeg4v3 (2), other (3)
+- Audio codecs: pcm_s16le (1,234), aac (1,004), ac3 (121), eac3 (93), dts (36), mp3 (15), other (24)
+- Resolutions: 1920x1080 (747), 1920x1440 (663), 1440x1080 (521), 720x1280 (59), 3840x2160 (55), 1280x960 (42), other (436)
+
+Music metadata
+- Metadata records: 2,436
+- Total duration represented: 7d 4h 50m
+- With artist: 1,128/2,436
+- With album: 630/2,436
+- With title: 1,170/2,436
+- With date: 568/2,436
+- With genre: 683/2,436
+
+Photo metadata
+- Image metadata records: 11,753
+- With camera make/model: 8,614/11,753
+- With capture date: 9,456/11,753
+- With GPS coordinates: 4,022/11,753
+- With image dimensions: 11,693/11,753
+- With keywords/description: 2,064/11,753
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2 took 5s
+❯ echo "libstats exit: $?"
+libstats exit: 0
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2
+❯ sqlite3 index/library.db 'PRAGMA user_version;'
+╭──────────────╮
+│ user_version │
+╞══════════════╡
+│            2 │
+╰──────────────╯
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2
+❯ libdoctor --quick
+Doctor: checking database locks...
+Doctor: opening the database read-only...
+Doctor: checking schema...
+Doctor: running bounded full-text smoke test...
+Doctor: checking NAS, Ollama, and AnythingLLM runtime...
+{
+  "checks": {
+    "bounded_fts_smoke": {
+      "count": 0,
+      "detail": "query completed",
+      "ok": true
+    },
+    "database_locks": {
+      "count": 0,
+      "detail": {
+        "feedback": {
+          "database": "/Users/player_one/Projects/library-ai/index/search-feedback.db",
+          "exists": true,
+          "holders": [],
+          "impacts": [],
+          "locked": false,
+          "stale_metadata": []
+        },
+        "library": {
+          "database": "/Users/player_one/Projects/library-ai/index/library.db",
+          "exists": true,
+          "holders": [],
+          "impacts": [],
+          "locked": false,
+          "stale_metadata": [
+            {
+              "command": null,
+              "metadata": "pid=17702 command=src/index_cli.py scan /Volumes/ai-index/shared --source shared --mode filename",
+              "path": "/Users/player_one/Projects/library-ai/index/library.db.write.lock",
+              "pid": 17702,
+              "reason": "lock is free but owner metadata remains",
+              "role": "application_writer",
+              "running": false
+            }
+          ]
+        }
+      },
+      "ok": true
+    },
+    "embedding_identity": {
+      "count": 0,
+      "detail": {
+        "identity": "nomic-embed-text:0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "metadata_rows": 1,
+        "stale_documents": 0,
+        "stale_scan": "skipped"
+      },
+      "ok": true
+    },
+    "expected_mcp_servers": {
+      "count": 0,
+      "detail": {
+        "config": "/Users/player_one/Library/Application Support/anythingllm-desktop/storage/plugins/anythingllm_mcp_servers.json",
+        "missing": []
+      },
+      "ok": true
+    },
+    "indexed_documents": {
+      "count": 0,
+      "detail": {
+        "count": 60026,
+        "minimum": 1
+      },
+      "ok": true
+    },
+    "indexed_source_counts": {
+      "count": 0,
+      "detail": {
+        "counts": {
+          "backups": 36834,
+          "calibre": 912,
+          "library": 4309,
+          "music": 2436,
+          "photos": 13884,
+          "shared": 41,
+          "videos": 1610
+        },
+        "expected": [],
+        "missing": []
+      },
+      "ok": true
+    },
+    "mount_state": {
+      "count": 6,
+      "detail": [
+        "/Volumes/ai-index/library",
+        "/Volumes/ai-index/videos",
+        "/Volumes/ai-index/photos",
+        "/Volumes/ai-index/music",
+        "/Volumes/ai-index/backups",
+        "/Volumes/ai-index/shared"
+      ],
+      "ok": false
+    },
+    "ollama_embedding_model": {
+      "count": 0,
+      "detail": {
+        "indexed": "nomic-embed-text:0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "running": "nomic-embed-text:0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+      },
+      "ok": true
+    },
+    "quick_check": {
+      "count": 0,
+      "detail": "skipped in quick mode; run without --quick for a full scan",
+      "ok": true
+    },
+    "required_document_columns": {
+      "count": 0,
+      "detail": "present",
+      "ok": true
+    },
+    "required_schema": {
+      "count": 0,
+      "detail": "present",
+      "ok": true
+    },
+    "required_vector_columns": {
+      "count": 0,
+      "detail": "present",
+      "ok": true
+    },
+    "scan_freshness": {
+      "count": 1,
+      "detail": {
+        "age_hours": null,
+        "latest_success_utc": null,
+        "maximum_age_hours": 192.0,
+        "missing_full_scan_sources": [
+          "music"
+        ],
+        "per_source_full_scan_utc": {
+          "backups": "2026-11-22T07:15:27.937453+00:00",
+          "library": "2026-11-22T07:02:03.683431+00:00",
+          "photos": "2026-11-22T07:07:38.665462+00:00",
+          "shared": "2026-11-22T18:02:08.737544+00:00",
+          "videos": "2026-11-22T07:02:12.885372+00:00"
+        }
+      },
+      "ok": false
+    },
+    "schema_version": {
+      "count": 0,
+      "detail": {
+        "expected": 2,
+        "installed": 2
+      },
+      "ok": true
+    },
+    "unfinished_scan_runs": {
+      "count": 0,
+      "detail": {
+        "count": 0
+      },
+      "ok": true
+    },
+    "unresolved_scan_failures": {
+      "count": 148,
+      "detail": {
+        "count": 148
+      },
+      "ok": false
+    }
+  },
+  "database": "/Users/player_one/Projects/library-ai/index/library.db",
+  "issues": [
+    "unresolved_scan_failures: {'count': 148}",
+    "mount_state: ['/Volumes/ai-index/library', '/Volumes/ai-index/videos', '/Volumes/ai-index/photos', '/Volumes/ai-index/music', '/Volumes/ai-index/backups', '/Volumes/ai-index/shared']",
+    "scan_freshness: {'latest_success_utc': None, 'age_hours': None, 'maximum_age_hours': 192.0, 'per_source_full_scan_utc': {'backups': '2026-11-22T07:15:27.937453+00:00', 'library': '2026-11-22T07:02:03.683431+00:00', 'photos': '2026-11-22T07:07:38.665462+00:00', 'shared': '2026-11-22T18:02:08.737544+00:00', 'videos': '2026-11-22T07:02:12.885372+00:00'}, 'missing_full_scan_sources': ['music']}"
+  ],
+  "mode": "quick",
+  "ok": false
+}
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2
+❯ libscan /Volumes/ai-index/music --source music --mode filename
+ERROR: /Volumes/ai-index/music is not mounted; refusing to scan.
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2
+❯ nas-up
+Password:
+Sorry, try again.
+Password:
+shared: mounted read/write (owner: player_one)
+library: mounted read-only (owner: player_one)
+videos: mounted read-only (owner: player_one)
+photos: mounted read-only (owner: player_one)
+music: mounted read-only (owner: player_one)
+backups: mounted read-only (owner: player_one)
+rm: /Volumes/ai-index/shared/.library-ai-rwtest-4063: Permission denied
+CRITICAL: shared is NOT writable — check ai-index permissions on the NAS
+library: read-only access verified
+videos: read-only access verified
+photos: read-only access verified
+music: read-only access verified
+backups: read-only access verified
+Mount check complete WITH FAILURES.
+
+library-ai on  main is 📦 v0.2.2 via 🐍 v3.15.2 took 12s
+❯ libscan /Volumes/ai-index/music --source music --mode filename
+Discovering files under /Volumes/ai-index/music (source=music, mode=filename)
+Discovery progress: 1,397 files in 359 directories; elapsed 10s; current: /Volumes/ai-index/music/iTunes/Queen/Greatest Hits - We Will Rock You Edition
+Discovery progress: 1,881 files in 771 directories; elapsed 20s; current: /Volumes/ai-index/music/iTunes/Album Artwork/Cache/1356B936C9496932/13/01
+Scanning 2717 item(s) under /Volumes/ai-index/music (source=music, mode=filename)
+Scan progress: item 555/2,717; hashed 0 B; elapsed 0s; current: /Volumes/ai-index/music/Ringtones/Recycle Bin - Shortcut.lnk
+Scan progress: item 780/2,717; hashed 0 B; elapsed 10s; current: /Volumes/ai-index/music/iTunes/iTunes Media/Mobile Applications/Spartan Hero 1.11.ipa
+Scan progress: item 838/2,717; hashed 0 B; elapsed 20s; current: /Volumes/ai-index/music/iTunes/iTunes Media/Mobile Applications/MixADot 2.0.ipa
+Scan progress: item 1,886/2,717; hashed 0 B; elapsed 30s; current: /Volumes/ai-index/music/iTunes/Album Artwork/Cache/1356B936C9496932/12/12/03/1356B936C9496932-FECE33067CF853CC.itc
+Scan progress: item 1,939/2,717; hashed 0 B; elapsed 40s; current: /Volumes/ai-index/music/iTunes/Album Artwork/Cache/1356B936C9496932/06/03/12/1356B936C9496932-9D164447EDCE1C36.itc
+Scan progress: item 1,992/2,717; hashed 0 B; elapsed 50s; current: /Volumes/ai-index/music/iTunes/Album Artwork/Cache/1356B936C9496932/00/05/04/1356B936C9496932-11149DEB7454A450.itc2
+Scan progress: item 2,717/2,717; hashed 0 B; elapsed 51s; current: /Volumes/ai-index/music/colby_pixel/thor ragnarok theme song.m4a
+Done: 281 added, 0 updated, 2436 skipped/unchanged, 0 oversized content file(s) skipped, 0 image(s) skipped without OCR, 0 persistent failure(s) skipped, 0 existing fallback(s) kept, 9 excluded, 0 new failure(s).Discovering files under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files (source=library, mode=content)
 Scanning 1 item(s) under /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files (source=library, mode=content)
 Scan progress: item 1/1; hashed 0 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files/note.txt
 Scan progress: item 1/1; hashed 15 B; elapsed 0s; current: /private/var/folders/k9/6chb_l7j461_ff6r2wf0cgtm0000gp/T/tmpvysn5rr2/files/note.txt
