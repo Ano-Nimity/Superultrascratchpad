@@ -807,3 +807,73 @@ Doctor: checking NAS, Ollama, and AnythingLLM runtime...
   "mode": "quick",
   "ok": false
 }
+---------------------------------
+❯ libstats
+Statistics: counting documents and index chunks...
+Statistics: summarizing failures and media metadata...
+Library index statistics
+
+Overview
+- Documents: 60,026
+- Search chunks: 188,179 full-text; 188,179 vectors
+- Latest indexed record: 2026-11-22 13:02:08
+- Database size: 1.9 GiB
+- Embedding identity: nomic-embed-text:0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f
+- Documents with stale/missing embedding identity: 0
+
+Documents by source and achieved mode
+- backups / content: 6,892
+- backups / filename: 29,942
+- calibre / content: 904
+- calibre / metadata: 8
+- library / content: 71
+- library / filename: 4,238
+- music / content: 341
+- music / metadata: 2,095
+- photos / content: 9,802
+- photos / filename: 60
+- photos / metadata: 4,022
+- shared / filename: 41
+- videos / content: 404
+- videos / filename: 868
+- videos / metadata: 338
+
+Index quality
+- Requested content, achieved metadata: 8
+- Fallback reasons: extraction error (8)
+- Excluded paths: 0
+- Persistent failures: 148
+  - backups / extraction: 68
+  - calibre / extraction: 62
+  - library / extraction: 3
+  - photos / extraction: 6
+  - videos / extraction: 9
+
+Formats
+- jpg (12,364), png (5,950), zip (3,568), [unknown] (2,977), heic (2,841), mov (2,647), svg (2,581), eps (2,456), dxf (2,441), bin (2,014), ini (1,880), txt (1,364), other (16,943)
+
+Video technical metadata
+- Metadata records: 3,741
+- By source: photos (2,131), videos (1,610)
+- Total duration represented: 24d 10h 45m 36s
+- Total file size represented: 1.4 TiB
+- Video codecs: h264 (1,389), hevc (1,032), png (43), mjpeg (32), mpeg4 (22), msmpeg4v3 (2), other (3)
+- Audio codecs: pcm_s16le (1,234), aac (1,004), ac3 (121), eac3 (93), dts (36), mp3 (15), other (24)
+- Resolutions: 1920x1080 (747), 1920x1440 (663), 1440x1080 (521), 720x1280 (59), 3840x2160 (55), 1280x960 (42), other (436)
+
+Music metadata
+- Metadata records: 2,436
+- Total duration represented: 7d 4h 50m
+- With artist: 1,128/2,436
+- With album: 630/2,436
+- With title: 1,170/2,436
+- With date: 568/2,436
+- With genre: 683/2,436
+
+Photo metadata
+- Image metadata records: 11,753
+- With camera make/model: 8,614/11,753
+- With capture date: 9,456/11,753
+- With GPS coordinates: 4,022/11,753
+- With image dimensions: 11,693/11,753
+- With keywords/description: 2,064/11,753
