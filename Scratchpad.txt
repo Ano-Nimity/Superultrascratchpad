@@ -1,1 +1,3 @@
 
+⚠️ WARNING: Keep-Alive & Context Window Mismatch
+By default, Ollama unloads models after 5 minutes of inactivity and defaults to a 2048 or 4096 token context window—which is too small for OpenCode and AnythingLLM RAG chunks. Set OLLAMA_KEEP_ALIVE=30m in your macOS environment variables, and create a custom Modelfile with num_ctx 16384 (or 32768) so all three tools share the same model instance without triggering slow reloads.
