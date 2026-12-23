@@ -1,3 +1,84 @@
 
 ⚠️ WARNING: Keep-Alive & Context Window Mismatch
 By default, Ollama unloads models after 5 minutes of inactivity and defaults to a 2048 or 4096 token context window—which is too small for OpenCode and AnythingLLM RAG chunks. Set OLLAMA_KEEP_ALIVE=30m in your macOS environment variables, and create a custom Modelfile with num_ctx 16384 (or 32768) so all three tools share the same model instance without triggering slow reloads.
+
+
+Because your `Brewfile` uses `brew "ollama"`, **creating a Homebrew service `.env` file** is the cleanest way to make those settings survive logouts, reboots, and `brew upgrade` runs. Standard `.zshrc` exports do not apply to background services or GUI apps.
+
+### Option 1: If You Run Ollama via Homebrew (`brew services`) — Recommended
+
+Homebrew reads persistent service environment variables from `~/.homebrew/services/ollama.env`.
+
+1. **Create the `.env` directory and file:**
+```bash
+mkdir -p ~/.homebrew/services
+cat << 'EOF' > ~/.homebrew/services/ollama.env
+OLLAMA_FLASH_ATTENTION=1
+OLLAMA_KV_CACHE_TYPE=q8_0
+OLLAMA_CONTEXT_LENGTH=32768
+OLLAMA_KEEP_ALIVE=-1
+EOF
+
+```
+
+
+*(If you run Docker or VMware Fusion heavily alongside Ollama, change `32768` to `16384`.)*
+*Verification:* Run `cat ~/.homebrew/services/ollama.env` and confirm all four `KEY=value` lines appear with no extra spaces.
+2. **Restart the Ollama service so Homebrew writes them into the LaunchAgent plist:**
+```bash
+brew services restart ollama
+
+```
+
+
+*Verification:* Run `grep -A 2 OLLAMA_CONTEXT_LENGTH ~/Library/LaunchAgents/homebrew.mxcl.ollama.plist` and confirm `<string>32768</string>` is present.
+3. **Load your model once and confirm the active context and GPU allocation:**
+```bash
+ollama run qwen3:14b-q4_K_M "ok"
+ollama ps
+
+```
+
+
+*Verification:* In the `ollama ps` table, `CONTEXT` should show `32768` and `PROCESSOR` should show `100% GPU` (and stay loaded because of `OLLAMA_KEEP_ALIVE=-1`).
+
+---
+
+### Option 2: If You Run the Ollama Menu Bar App Instead
+
+If you launch the Ollama GUI app rather than `brew services`, `launchctl setenv` resets on logout. Use a user LaunchAgent plist to reapply those variables at every login:
+
+1. **Create the LaunchAgent plist:**
+```bash
+cat << 'EOF' > ~/Library/LaunchAgents/com.ollama.env.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.ollama.env</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>-c</string>
+    <string>/bin/launchctl setenv OLLAMA_FLASH_ATTENTION 1; /bin/launchctl setenv OLLAMA_KV_CACHE_TYPE q8_0; /bin/launchctl setenv OLLAMA_CONTEXT_LENGTH 32768; /bin/launchctl setenv OLLAMA_KEEP_ALIVE -1</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+</dict>
+</plist>
+EOF
+
+```
+
+
+*Verification:* Run `plutil -lint ~/Library/LaunchAgents/com.ollama.env.plist` and confirm it outputs `OK`.
+2. **Load the LaunchAgent immediately:**
+```bash
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.ollama.env.plist
+
+```
+
+
+*Verification:* Run `launchctl getenv OLLAMA_CONTEXT_LENGTH` and confirm it returns `32768`.
+3. **Quit and reopen Ollama.app**, then run a prompt and check `ollama ps` to confirm `CONTEXT` is `32768` and `PROCESSOR` is `100% GPU`.
